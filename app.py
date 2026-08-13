@@ -6,7 +6,7 @@ import os
 app = Flask(__name__)
 
 # Gemini API key comes from Render's environment variables.
-API_KEY = os.environ.get("AQ.Ab8RN6JxpKBZZmY4KnoN0GwtZ1TyzpC5pEZX8VPx8ZUMICdnvg")
+API_KEY = os.environ.get("GEMINI_API_KEY")
 
 if not API_KEY:
     raise RuntimeError("GEMINI_API_KEY is not configured.")
